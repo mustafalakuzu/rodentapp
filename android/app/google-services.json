@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "165190147653",
+    "firebase_url": "https://advancepestmanagement-2024-default-rtdb.firebaseio.com",
+    "project_id": "advancepestmanagement-2024",
+    "storage_bucket": "advancepestmanagement-2024.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165190147653:android:968d67f9b275f968620d2c",
+        "android_client_info": {
+          "package_name": "com.avianmanagement.rodentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO7DqrVE3RqRN2vB3fge_uUTgXqSUlMSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165190147653:android:632e083c5fdf9c10620d2c",
+        "android_client_info": {
+          "package_name": "com.example.rodent_control"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO7DqrVE3RqRN2vB3fge_uUTgXqSUlMSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
